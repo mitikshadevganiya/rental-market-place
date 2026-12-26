@@ -1,0 +1,210 @@
+.featured-section {
+  padding: clamp(3rem, 6vw, 5.5rem) 7%;
+  background-color: #FFFFFF;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: clamp(2rem, 4vw, 3.5rem);
+}
+
+.section-label {
+  display: inline-block;
+  padding: 0.45rem 1.15rem;
+  background-color: #F7F1E3;
+  color: #9A7835;
+  border: 1px solid rgba(197, 160, 89, 0.4);
+  border-radius: 2rem;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+}
+
+.section-heading h2 {
+  font-family: 'Poppins', sans-serif;
+  font-size: clamp(1.8rem, 3.2vw, 2.6rem);
+  font-weight: 700;
+  color: #141918;
+  margin: 1rem 0 0.6rem;
+}
+
+.section-heading p {
+  font-family: 'Inter', sans-serif;
+  font-size: clamp(0.92rem, 1.2vw, 1.05rem);
+  color: #5F6B66;
+  line-height: 1.65;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(1.2rem, 2.2vw, 1.8rem);
+}
+
+.product-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background-color: #FFFFFF;
+  border: 1px solid #E5E2D9;
+  border-radius: 1.15rem;
+  box-shadow: 0 10px 25px rgba(20, 25, 24, 0.04);
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 0.35s ease,
+              border-color 0.35s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-10px);
+  border-color: #C5A059;
+  box-shadow: 0 24px 42px rgba(15, 82, 71, 0.12);
+}
+
+.product-image {
+  position: relative;
+  overflow: hidden;
+  background-color: #F4F2EC;
+}
+
+.product-image img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 5 / 4;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.product-card:hover .product-image img {
+  transform: scale(1.08);
+}
+
+/* Luxury Obsidian + Gold Badge */
+.product-badge {
+  position: absolute;
+  top: 0.9rem;
+  left: 0.9rem;
+  z-index: 2;
+  padding: 0.38rem 0.85rem;
+  border-radius: 2rem;
+  background: rgba(20, 25, 24, 0.82);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(197, 160, 89, 0.6);
+  color: #E8D29B;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.product-info {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 1.25rem;
+}
+
+.product-category {
+  color: #B08B43;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+}
+
+.product-info h3 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.06rem;
+  font-weight: 600;
+  color: #141918;
+  margin: 0.5rem 0 0.4rem;
+}
+
+.product-location {
+  color: #5F6B66;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.84rem;
+  margin: 0 0 1.2rem;
+}
+
+.product-bottom {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.7rem;
+  border-top: 1px solid #EFECE4;
+  padding-top: 1rem;
+}
+
+.price strong {
+  color: #0F5247;
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.price span {
+  color: #5F6B66;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.8rem;
+  margin-left: 2px;
+}
+
+.product-bottom button {
+  border: none;
+  background: linear-gradient(135deg, #0F5247 0%, #0A3830 100%);
+  color: #FFFFFF;
+  padding: 0.65rem 1rem;
+  border-radius: 0.55rem;
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  font-size: 0.8rem;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(15, 82, 71, 0.2);
+  transition: all 0.25s ease;
+}
+
+.product-bottom button:hover {
+  background: linear-gradient(135deg, #C5A059 0%, #B08B43 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(197, 160, 89, 0.3);
+}
+
+.view-all {
+  display: flex;
+  justify-content: center;
+  margin-top: 3rem;
+}
+
+.view-all button {
+  padding: 0.9rem 2.2rem;
+  border: 1.5px solid #0F5247;
+  border-radius: 0.65rem;
+  background: transparent;
+  color: #0F5247;
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  font-size: 0.92rem;
+  letter-spacing: 0.3px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.view-all button:hover {
+  background-color: #0F5247;
+  border-color: #C5A059;
+  color: #FFFFFF;
+  box-shadow: 0 10px 24px rgba(15, 82, 71, 0.24);
+  transform: translateY(-2px);
+}
+
+@media (max-width: 992px) {
+  .products-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 480px) {
+  .featured-section { padding-left: 5%; padding-right: 5%; }
+  .products-grid { grid-template-columns: 1fr; }
+}

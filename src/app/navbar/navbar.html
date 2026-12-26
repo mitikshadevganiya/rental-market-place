@@ -1,0 +1,22 @@
+<nav class="navbar">
+  <a routerLink="/" class="logo">
+    <img src="/images/logo2.png" alt="Stuff Club Logo" />
+    <span>StuffClub</span>
+  </a>
+
+  <div class="nav-links">
+    <a
+      routerLink="/"
+      routerLinkActive="active"
+      [routerLinkActiveOptions]="{ exact: true }"
+    >Home</a>
+   <a routerLink="/how-it-works" routerLinkActive="active">How It Works</a>
+    <a href="#categories">Categories</a>
+    <a href="#host">Become a host</a>
+  </div>
+
+  <div class="nav-buttons">
+    <button type="button" class="login-btn">Login</button>
+    <button type="button" class="register-btn">Register</button>
+  </div>
+</nav>

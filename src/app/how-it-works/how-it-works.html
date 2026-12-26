@@ -1,0 +1,34 @@
+<section id="how-it-works" class="how-it-works">
+  <div class="section-heading">
+    <span class="section-label">HOW STUFFCLUB WORKS</span>
+    <h2>Rent With Confidence</h2>
+    <p>
+      Replacing a separate catalog page with clear rental protection removes hesitation before checkout.
+    </p>
+  </div>
+
+  <div class="steps-grid">
+    @for (step of steps; track step.number) {
+      <article class="step-card">
+        <div class="step-top">
+          <span class="step-number">{{ step.number }}</span>
+          <span class="step-icon" aria-hidden="true">{{ step.icon }}</span>
+        </div>
+        <h3>{{ step.title }}</h3>
+        <p>{{ step.description }}</p>
+      </article>
+    }
+  </div>
+
+  <div class="trust-banner">
+    <div class="trust-copy">
+      <strong>StuffClub Protection</strong>
+      <span>ID-verified hosts, inspection logs, and clear damage terms on every booking.</span>
+    </div>
+    <div class="trust-actions">
+      <a routerLink="/category/electronics" class="btn-gold">Browse Electronics</a>
+      <a href="#host" class="btn-outline">List an Item</a>
+    </div>
+  </div>
+</section>
+

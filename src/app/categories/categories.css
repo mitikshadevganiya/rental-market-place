@@ -1,0 +1,115 @@
+.categories-section {
+  padding: clamp(3rem, 6vw, 5.5rem) 7%;
+  background-color: #F7F5F0;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: clamp(2rem, 4vw, 3.5rem);
+}
+
+.section-label {
+  display: inline-block;
+  color: #0F5247;
+  background: #F7F1E3;
+  border: 1px solid rgba(197, 160, 89, 0.4);
+  padding: 0.45rem 1.15rem;
+  border-radius: 2rem;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+}
+
+.section-heading h2 {
+  font-family: 'Poppins', sans-serif;
+  font-size: clamp(1.8rem, 3.2vw, 2.6rem);
+  font-weight: 700;
+  color: #141918;
+  margin: 1rem 0 0.6rem;
+}
+
+.section-heading p {
+  font-family: 'Inter', sans-serif;
+  font-size: clamp(0.92rem, 1.2vw, 1.05rem);
+  color: #5F6B66;
+  line-height: 1.65;
+  max-width: 55ch;
+  margin: 0 auto;
+}
+
+.categories-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(1.2rem, 2.2vw, 1.8rem);
+  perspective: 1000px;
+}
+
+.category-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: #FFFFFF;
+  border-radius: 1.15rem;
+  cursor: pointer;
+  border: 1px solid #E5E2D9;
+  box-shadow: 0 10px 24px rgba(20, 25, 24, 0.04);
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 0.35s ease,
+              border-color 0.35s ease;
+}
+
+.category-card:hover {
+  transform: translateY(-10px) rotateX(3deg);
+  box-shadow: 0 22px 40px rgba(15, 82, 71, 0.14);
+  border-color: #C5A059;
+}
+
+.card-media {
+  overflow: hidden;
+  background: #F4F2EC;
+  padding: 0.75rem 0.75rem 0;
+}
+
+.category-card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 5 / 4;
+  object-fit: cover;
+  border-radius: 0.8rem;
+  transition: transform 0.5s ease;
+}
+
+.category-card:hover img {
+  transform: scale(1.07);
+}
+
+.category-info {
+  padding: 1.15rem 1.2rem 1.3rem;
+  background: #FFFFFF;
+}
+
+.category-info h3 {
+  font-family: 'Poppins', sans-serif;
+  font-size: clamp(1rem, 1.3vw, 1.12rem);
+  font-weight: 600;
+  color: #0F5247;
+  margin: 0 0 0.35rem;
+}
+
+.category-info p {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.85rem;
+  color: #5F6B66;
+  line-height: 1.5;
+  margin: 0;
+}
+
+@media (max-width: 992px) {
+  .categories-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 480px) {
+  .categories-section { padding-left: 5%; padding-right: 5%; }
+  .categories-grid { grid-template-columns: 1fr; }
+}
