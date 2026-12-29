@@ -1,0 +1,281 @@
+
+/* FURNITURE PAGE */
+
+.furniture-hero {
+    min-height: 570px;
+    padding: 65px 7%;
+    background: linear-gradient(120deg, #f8f1e7, #eee1d0);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    overflow: hidden;
+}
+
+.hero-content {
+    flex: 1;
+    max-width: 520px;
+}
+
+.hero-tag {
+    color: #9b704b;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.hero-content h1 {
+    font-size: clamp(38px, 5vw, 62px);
+    line-height: 1.15;
+    color: #493729;
+    margin: 20px 0;
+}
+
+.hero-content h1 span {
+    display: block;
+    color: #a77b52;
+}
+
+.hero-content p {
+    color: #756353;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.hero-btn {
+    display: inline-block;
+    padding: 14px 28px;
+    background: #765238;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background: #4e3625;
+    transform: translateY(-3px);
+}
+
+/* HERO IMAGE COLLAGE */
+
+.hero-img {
+    flex: 1;
+    max-width: 550px;
+    height: 420px;
+    position: relative;
+}
+
+.hero-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 12px 30px rgba(75, 52, 34, 0.15);
+}
+
+.image-one {
+    position: absolute;
+    width: 65%;
+    height: 320px;
+    top: 35px;
+    left: 0;
+    z-index: 2;
+}
+
+.image-two {
+    position: absolute;
+    width: 48%;
+    height: 210px;
+    right: 0;
+    top: 0;
+    z-index: 3;
+}
+
+.image-three {
+    position: absolute;
+    width: 48%;
+    height: 190px;
+    right: 0;
+    bottom: 0;
+    z-index: 1;
+}
+
+/* PRODUCTS SECTION */
+
+.furniture-products {
+    padding: 75px 7%;
+    background: #fcfaf6;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading span {
+    color: #a77b52;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.section-heading h2 {
+    color: #493729;
+    font-size: clamp(27px, 4vw, 38px);
+    margin: 12px 0;
+}
+
+.section-heading p {
+    color: #857566;
+    font-size: 15px;
+}
+
+/* PRODUCT GRID */
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 28px;
+}
+
+.product-card {
+    background: #fff;
+    border: 1px solid #eee5d9;
+    border-radius: 10px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 28px rgba(85, 61, 39, 0.12);
+}
+
+.product-card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    display: block;
+}
+
+.product-info {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.product-info h3 {
+    color: #493729;
+    font-size: 18px;
+    margin: 0 0 10px;
+}
+
+.product-info p {
+    color: #817466;
+    font-size: 13px;
+    line-height: 1.6;
+    min-height: 42px;
+    margin: 0 0 15px;
+}
+
+.product-info h4 {
+    color: #765238;
+    font-size: 21px;
+    margin: 0 0 12px;
+}
+
+.product-info h4 span {
+    color: #998b7e;
+    font-size: 12px;
+    font-weight: 400;
+}
+
+.availability {
+    color: #39754d;
+    background: #eaf4eb;
+    padding: 6px 10px;
+    border-radius: 4px;
+    font-size: 12px;
+    width: fit-content;
+    margin-bottom: 15px;
+}
+
+.product-info button {
+    margin-top: auto;
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    background: #765238;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.product-info button:hover {
+    background: #4e3625;
+}
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+    .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .furniture-hero {
+        padding: 55px 5%;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+    .furniture-hero {
+        flex-direction: column;
+        padding: 45px 6%;
+        text-align: center;
+    }
+
+    .hero-content {
+        max-width: 100%;
+    }
+
+    .hero-img {
+        width: 100%;
+        height: 330px;
+    }
+
+    .image-one {
+        height: 250px;
+    }
+
+    .image-two {
+        height: 160px;
+    }
+
+    .image-three {
+        height: 145px;
+    }
+
+    .furniture-products {
+        padding: 50px 5%;
+    }
+
+    .product-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .product-card img {
+        height: 250px;
+    }
+}

@@ -1,0 +1,19 @@
+:root {
+  --primary: #0F5247;
+  --primary-dark: #0A3830;
+  --primary-soft: #E8F0ED;
+  --accent: #C5A059;
+  --accent-hover: #B08B43;
+  --accent-soft: #F7F1E3;
+  --bg: #F7F5F0;
+  --surface: #FFFFFF;
+  --dark: #141918;
+  --text-muted: #5F6B66;
+  --border: #E5E2D9;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--dark);
+  margin: 0;
+}
