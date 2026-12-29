@@ -1,22 +1,192 @@
-<nav class="navbar">
-  <a routerLink="/" class="logo">
-    <img src="/images/logo2.png" alt="Stuff Club Logo" />
-    <span>StuffClub</span>
-  </a>
 
-  <div class="nav-links">
-    <a
-      routerLink="/"
-      routerLinkActive="active"
-      [routerLinkActiveOptions]="{ exact: true }"
-    >Home</a>
-   <a routerLink="/how-it-works" routerLinkActive="active">How It Works</a>
-    <a href="#categories">Categories</a>
-    <a href="#host">Become a host</a>
+<header class="navbar">
+
+  <!-- TOP NAVIGATION -->
+  <div class="navbar-container">
+
+    <!-- LOGO -->
+    <a routerLink="/" class="logo" (click)="closeMenu()">
+      stuff<span>club.</span>
+      <small>RENT • REUSE • REPEAT</small>
+    </a>
+
+    <!-- DESKTOP NAVIGATION -->
+    <nav class="nav-links">
+
+      <a routerLink="/" routerLinkActive="active"
+         [routerLinkActiveOptions]="{exact:true}">
+        Home
+      </a>
+
+      <a routerLink="/discover" routerLinkActive="active">
+        Discover
+      </a>
+
+      <!-- CATEGORY DROPDOWN -->
+      <div class="category-menu">
+
+        <span class="category-trigger">
+          Categories
+          <span class="arrow">⌄</span>
+        </span>
+
+        <div class="category-dropdown">
+
+          <a routerLink="/category/electronics">
+            <span>01</span>
+            Electronics
+          </a>
+
+          <a routerLink="/category/furniture">
+            <span>02</span>
+            Furniture & Home
+          </a>
+
+          <a routerLink="/category/fashion">
+            <span>03</span>
+            Fashion & Beauty
+          </a>
+
+          <a routerLink="/category/tools">
+            <span>04</span>
+            Tools & Equipment
+          </a>
+
+          <a routerLink="/category/adventure">
+            <span>05</span>
+            Outdoor & Adventure
+          </a>
+
+        </div>
+
+      </div>
+
+      <a routerLink="/about">About</a>
+
+      <a routerLink="/contact">Contact</a>
+
+    </nav>
+
+    <!-- NAVBAR ACTIONS -->
+    <div class="nav-actions">
+
+      <!-- SEARCH -->
+      <div class="search-box">
+
+        <span class="search-icon">⌕</span>
+
+        <input
+          #searchInput
+          type="text"
+          placeholder="Search rentals..."
+          (keyup.enter)="searchProducts(searchInput.value)"
+        />
+
+        <button
+          type="button"
+          class="search-button"
+          aria-label="Search"
+          (click)="searchProducts(searchInput.value)">
+          →
+        </button>
+
+      </div>
+
+      <!-- WISHLIST -->
+      <a routerLink="/wishlist" class="wishlist" aria-label="Wishlist">
+        ♡
+      </a>
+
+      <!-- LOGIN ROLE OPTIONS -->
+      <div class="login-menu">
+
+        <button class="login-button">
+          Login <span>⌄</span>
+        </button>
+
+        <div class="login-dropdown">
+
+          <p>Welcome to StuffClub</p>
+
+          <button (click)="loginAs('user')">
+            <span>♙</span>
+            <span>
+              <strong>Login as User</strong>
+              <small>Discover and rent products</small>
+            </span>
+          </button>
+
+          <button (click)="loginAs('host')">
+            <span>♧</span>
+            <span>
+              <strong>Login as Host</strong>
+              <small>List products and earn</small>
+            </span>
+          </button>
+
+        </div>
+
+      </div>
+
+      <!-- MOBILE MENU BUTTON -->
+      <button
+        class="mobile-menu-button"
+        (click)="toggleMenu()"
+        aria-label="Toggle navigation">
+
+        {{ mobileMenuOpen ? '✕' : '☰' }}
+
+      </button>
+
+    </div>
+
   </div>
 
-  <div class="nav-buttons">
-    <button type="button" class="login-btn">Login</button>
-    <button type="button" class="register-btn">Register</button>
+  <!-- MOBILE NAVIGATION -->
+  <div class="mobile-menu" [class.open]="mobileMenuOpen">
+
+    <a routerLink="/" (click)="closeMenu()">Home</a>
+
+    <a routerLink="/discover" (click)="closeMenu()">Discover</a>
+
+    <p>SHOP BY CATEGORY</p>
+
+    <a routerLink="/category/electronics" (click)="closeMenu()">
+      Electronics
+    </a>
+
+    <a routerLink="/category/furniture" (click)="closeMenu()">
+      Furniture & Home
+    </a>
+
+    <a routerLink="/category/fashion" (click)="closeMenu()">
+      Fashion & Beauty
+    </a>
+
+    <a routerLink="/category/tools" (click)="closeMenu()">
+      Tools & Equipment
+    </a>
+
+    <a routerLink="/category/adventure" (click)="closeMenu()">
+      Outdoor & Adventure
+    </a>
+
+    <a routerLink="/about" (click)="closeMenu()">About</a>
+
+    <a routerLink="/contact" (click)="closeMenu()">Contact</a>
+
+    <div class="mobile-login">
+
+      <button (click)="loginAs('user')">
+        Login as User
+      </button>
+
+      <button (click)="loginAs('host')">
+        Login as Host
+      </button>
+
+    </div>
+
   </div>
-</nav>
+
+</header>

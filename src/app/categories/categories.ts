@@ -1,9 +1,14 @@
+
 import { Component } from '@angular/core';
+import { RouterLink } from '@angular/router';
 
 @Component({
-  imports: [],
   selector: 'app-categories',
-  styleUrl: './categories.css',
+  standalone: true,
+  imports: [RouterLink],
   templateUrl: './categories.html',
+  styleUrl: './categories.css'
 })
-export class Categories {}
+export class Categories {
+
+}

@@ -1,9 +1,29 @@
+
 import { Component } from '@angular/core';
+import { Router } from '@angular/router';
 
 @Component({
-  imports: [],
   selector: 'app-hero',
-  styleUrl: './hero.css',
+  standalone: true,
+  imports: [],
   templateUrl: './hero.html',
+  styleUrl: './hero.css'
 })
-export class Hero {}
+export class Hero {
+
+  constructor(private router: Router) {}
+
+  searchRentals(searchText: string, selectedCity: string) {
+
+    const search = searchText.trim();
+
+    this.router.navigate(['/discover'], {
+      queryParams: {
+        q: search || null,
+        city: selectedCity || null
+      }
+    });
+
+  }
+
+}

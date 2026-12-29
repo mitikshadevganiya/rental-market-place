@@ -1,72 +1,200 @@
+
 <section class="hero">
-  <!-- Ambient 3D Glow Shapes -->
-  <div class="bg-orb orb-1"></div>
-  <div class="bg-orb orb-2"></div>
 
-  <div class="hero-content">
-    <div class="hero-badge">
-      <span class="pulse-dot"></span> Smart Peer-to-Peer Rentals
-    </div>
+  <!-- Background Decorations -->
+  <div class="hero-bg-shape shape-one"></div>
+  <div class="hero-bg-shape shape-two"></div>
+  <div class="hero-grid"></div>
 
-    <h1>
-      Rent What You Need.
-      <span>When You Need It.</span>
-    </h1>
+  <div class="hero-container">
 
-    <p>
-      Discover amazing products around you in Vadodara, Ahmedabad & Surat.
-      Rent smarter, save money, and enjoy more without buying everything.
-    </p>
+    <!-- LEFT CONTENT -->
+    <div class="hero-content">
 
-    <div class="search-box">
-      <div class="input-group">
-        <span class="icon">🔍</span>
-        <input type="text" placeholder="What are you looking for?" />
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        THE SMARTER WAY TO RENT
       </div>
 
-      <div class="divider"></div>
+      <h1>
+        Own Less.
+        <span>Experience More.</span>
+      </h1>
 
-      <div class="input-group select-group">
-        <span class="icon">📍</span>
-        <select>
-          <option value="">Select City</option>
-          <option value="vadodara">Vadodara</option>
-          <option value="ahmedabad">Ahmedabad</option>
-          <option value="surat">Surat</option>
-        </select>
+      <p class="hero-description">
+        Why buy when you can rent? Discover everything you need
+        for everyday life, special occasions and new experiences.
+        Rent locally, save more and make room for more.
+      </p>
+
+      <!-- HERO SEARCH -->
+      <div class="hero-search">
+
+        <div class="search-field">
+          <span class="search-icon">⌕</span>
+          <input
+            #searchInput
+            type="text"
+            placeholder="What do you need today?"
+            aria-label="Search rental products"
+            (keyup.enter)="searchRentals(searchInput.value, citySelect.value)"
+          />
+        </div>
+
+        <div class="search-divider"></div>
+
+        <div class="search-field city-field">
+          <span class="location-icon">⌖</span>
+          <select #citySelect aria-label="Select your city">
+            <option value="">All Cities</option>
+            <option value="Vadodara">Vadodara</option>
+            <option value="Ahmedabad">Ahmedabad</option>
+            <option value="Surat">Surat</option>
+          </select>
+        </div>
+
+        <button
+          class="search-submit"
+          type="button"
+          (click)="searchRentals(searchInput.value, citySelect.value)"
+        >
+          Search Rentals <span>→</span>
+        </button>
+
       </div>
 
-      <button type="button">Search Now</button>
+      <!-- SECONDARY ACTION -->
+      <button
+        class="explore-button"
+        type="button"
+        (click)="searchRentals('', '')"
+      >
+        Explore all products <span>↗</span>
+      </button>
+
+      <!-- TRUST INDICATORS -->
+      <div class="hero-trust">
+
+        <div class="trust-item">
+          <span class="trust-number">01</span>
+          <div>
+            <strong>Rent locally</strong>
+            <small>Discover nearby products</small>
+          </div>
+        </div>
+
+        <div class="trust-item">
+          <span class="trust-number">02</span>
+          <div>
+            <strong>Save smarter</strong>
+            <small>Pay only when you need</small>
+          </div>
+        </div>
+
+        <div class="trust-item">
+          <span class="trust-number">03</span>
+          <div>
+            <strong>Reuse more</strong>
+            <small>Make things go further</small>
+          </div>
+        </div>
+
+      </div>
+
     </div>
 
-    <div class="hero-stats">
-      <div class="stat"><strong>10k+</strong><span>Active Items</span></div>
-      <div class="stat"><strong>4.9★</strong><span>User Rating</span></div>
-      <div class="stat"><strong>100%</strong><span>Verified Hosts</span></div>
+    <!-- RIGHT 3D ORBITAL SHOWCASE -->
+    <div class="hero-visual orbital-visual">
+
+      <div class="orbit-ring ring-outer"></div>
+      <div class="orbit-ring ring-inner"></div>
+
+      <!-- Center Logo -->
+      <div class="orbit-center">
+        <div class="center-glow"></div>
+
+        <div class="center-logo">
+          <span>stuff</span><strong>club.</strong>
+        </div>
+
+        <small>RENT • REUSE • REPEAT</small>
+      </div>
+
+      <!-- Rotating Objects -->
+      <div class="orbit-track">
+
+        <div class="orbit-object object-one">
+          <div class="object-counter">
+            <div class="object-card">
+              <span class="object-emoji">📸</span>
+              <small>Camera</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="orbit-object object-two">
+          <div class="object-counter">
+            <div class="object-card">
+              <span class="object-emoji">💻</span>
+              <small>Laptop</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="orbit-object object-three">
+          <div class="object-counter">
+            <div class="object-card">
+              <span class="object-emoji">👜</span>
+              <small>Fashion</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="orbit-object object-four">
+          <div class="object-counter">
+            <div class="object-card">
+              <span class="object-emoji">🎮</span>
+              <small>Gaming</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="orbit-object object-five">
+          <div class="object-counter">
+            <div class="object-card">
+              <span class="object-emoji">🪑</span>
+              <small>Furniture</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="orbit-object object-six">
+          <div class="object-counter">
+            <div class="object-card">
+              <span class="object-emoji">🚲</span>
+              <small>Outdoor</small>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="orbit-caption">
+        <span></span>
+        ONE PLACE. EVERYTHING TO RENT.
+      </div>
+
     </div>
+
   </div>
 
-  <!-- 3D Illustration Showcase -->
-  <div class="hero-image-stage">
-    <div class="hero-3d-card">
-      <img src="/images/hero-img.png" alt="3D Rental Products Illustration" />
-    </div>
-
-    <!-- Floating 3D Glass Badges -->
-    <div class="floating-chip chip-top">
-      <span class="chip-icon">📸</span>
-      <div>
-        <strong>DSLR Camera</strong>
-        <small>₹500 / day</small>
-      </div>
-    </div>
-
-    <div class="floating-chip chip-bottom">
-      <span class="chip-icon">🛡️</span>
-      <div>
-        <strong>Insured Rentals</strong>
-        <small>Safe & Verified</small>
-      </div>
-    </div>
+  <!-- BOTTOM STRIP -->
+  <div class="hero-bottom">
+    <span>ONE PLATFORM</span>
+    <div></div>
+    <span>ENDLESS POSSIBILITIES</span>
+    <div></div>
+    <span>RENT • REUSE • REPEAT</span>
   </div>
+
 </section>

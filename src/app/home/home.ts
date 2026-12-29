@@ -1,10 +1,11 @@
 import { Component } from '@angular/core';
 import { Hero } from '../hero/hero';
 import { Categories } from '../categories/categories';
-import { FeaturedProduct } from '../featured-product/featured-product';
+import { TrendingRentals } from '../trending-rentals/trending-rentals';
+import { HowItWorks } from '../how-it-works/how-it-works';
 
 @Component({
-  imports: [Hero,Categories,FeaturedProduct],
+  imports: [Hero,Categories,TrendingRentals,HowItWorks],
   selector: 'app-home',
   styleUrl: './home.css',
   templateUrl: './home.html',
